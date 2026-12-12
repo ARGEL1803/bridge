@@ -1,0 +1,18 @@
+=== Sistema de notificaciones — Demostración Bridge ===
+
+--- 1. Cuatro combinaciones independientes ---
+1. NotificacionBasica por Consola
+  [CONSOLA] ana.torres@correo.mx | Aviso | Su solicitud S-101 cambió a EN_REVISION
+2. NotificacionBasica por Correo
+  [CORREO] Para: ana.torres@correo.mx | Asunto: Aviso | Cuerpo: Su solicitud S-101 cambió a EN_REVISION
+3. NotificacionUrgente por Consola
+  [CONSOLA] ana.torres@correo.mx | [URGENTE] Atención inmediata | SU SOLICITUD S-101 CAMBIÓ A EN_REVISION - Responda a la brevedad.
+4. NotificacionUrgente por Correo
+  [CORREO] Para: ana.torres@correo.mx | Asunto: [URGENTE] Atención inmediata | Cuerpo: SU SOLICITUD S-101 CAMBIÓ A EN_REVISION - Responda a la brevedad.
+
+--- 2. Cambiar el canal en tiempo de ejecución (la abstracción no cambia) ---
+  [CONSOLA] luis.perez@correo.mx | [URGENTE] Atención inmediata | FALTA UN DOCUMENTO - Responda a la brevedad.
+NotificacionUrgente por Correo
+  [CORREO] Para: luis.perez@correo.mx | Asunto: [URGENTE] Atención inmediata | Cuerpo: FALTA UN DOCUMENTO - Responda a la brevedad.
+
+Correos en la bandeja simulada: 3

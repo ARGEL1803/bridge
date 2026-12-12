@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 623 472" width="623" height="472" font-family="DejaVu Sans, Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="311.5" y="22.0" font-size="11" text-anchor="middle" fill="#111111" font-weight="bold">Secuencia: NotificacionUrgente enviada por CanalCorreo</text>
+<line x1="78.0" y1="68.0" x2="78.0" y2="416.0" stroke="#999999" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="309.1" y1="68.0" x2="309.1" y2="416.0" stroke="#999999" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="458.8" y1="68.0" x2="458.8" y2="416.0" stroke="#999999" stroke-width="1" stroke-dasharray="5,4"/>
+<rect x="30.0" y="42.0" width="96.0" height="26.0" rx="0" fill="#FFF6DC" stroke="#C9A227" stroke-width="1"/>
+<text x="78.0" y="59.0" font-size="9" text-anchor="middle" fill="#111111" font-weight="bold">:Cliente</text>
+<rect x="245.5" y="42.0" width="127.2" height="26.0" rx="0" fill="#FFF6DC" stroke="#C9A227" stroke-width="1"/>
+<text x="309.1" y="59.0" font-size="9" text-anchor="middle" fill="#111111" font-weight="bold">:NotificacionUrgente</text>
+<rect x="410.8" y="42.0" width="96.0" height="26.0" rx="0" fill="#FFF6DC" stroke="#C9A227" stroke-width="1"/>
+<text x="458.8" y="59.0" font-size="9" text-anchor="middle" fill="#111111" font-weight="bold">:CanalCorreo</text>
+<line x1="78.0" y1="102.0" x2="309.1" y2="102.0" stroke="#333333" stroke-width="1"/>
+<polygon points="309.1,102.0 300.1,98.0 300.1,106.0" fill="#333333" stroke="#333333" stroke-width="1"/>
+<text x="193.5" y="97.0" font-size="8" text-anchor="middle" fill="#222222">enviar("ana@correo.mx", "Falta un documento")</text>
+<line x1="309.1" y1="130.0" x2="339.1" y2="130.0" stroke="#333333" stroke-width="1"/>
+<line x1="339.1" y1="130.0" x2="339.1" y2="146.0" stroke="#333333" stroke-width="1"/>
+<line x1="339.1" y1="146.0" x2="309.1" y2="146.0" stroke="#333333" stroke-width="1"/>
+<line x1="309.1" y1="146.0" x2="316.1" y2="142.0" stroke="#333333" stroke-width="1"/>
+<line x1="309.1" y1="146.0" x2="316.1" y2="150.0" stroke="#333333" stroke-width="1"/>
+<text x="345.1" y="141.0" font-size="8" text-anchor="start" fill="#222222">arma asunto [URGENTE] y cuerpo</text>
+<line x1="309.1" y1="184.0" x2="458.8" y2="184.0" stroke="#333333" stroke-width="1"/>
+<polygon points="458.8,184.0 449.8,180.0 449.8,188.0" fill="#333333" stroke="#333333" stroke-width="1"/>
+<text x="383.9" y="179.0" font-size="8" text-anchor="middle" fill="#222222">enviar(dest, asunto, cuerpo)</text>
+<line x1="458.8" y1="212.0" x2="488.8" y2="212.0" stroke="#333333" stroke-width="1"/>
+<line x1="488.8" y1="212.0" x2="488.8" y2="228.0" stroke="#333333" stroke-width="1"/>
+<line x1="488.8" y1="228.0" x2="458.8" y2="228.0" stroke="#333333" stroke-width="1"/>
+<line x1="458.8" y1="228.0" x2="465.8" y2="224.0" stroke="#333333" stroke-width="1"/>
+<line x1="458.8" y1="228.0" x2="465.8" y2="232.0" stroke="#333333" stroke-width="1"/>
+<text x="494.8" y="223.0" font-size="8" text-anchor="start" fill="#222222">guarda en bandeja de salida</text>
+<line x1="458.8" y1="266.0" x2="309.1" y2="266.0" stroke="#333333" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="309.1" y1="266.0" x2="317.1" y2="262.0" stroke="#333333" stroke-width="1"/>
+<line x1="309.1" y1="266.0" x2="317.1" y2="270.0" stroke="#333333" stroke-width="1"/>
+<text x="383.9" y="261.0" font-size="8" text-anchor="middle" fill="#222222">listo</text>
+<line x1="309.1" y1="302.0" x2="78.0" y2="302.0" stroke="#333333" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="78.0" y1="302.0" x2="86.0" y2="298.0" stroke="#333333" stroke-width="1"/>
+<line x1="78.0" y1="302.0" x2="86.0" y2="306.0" stroke="#333333" stroke-width="1"/>
+<text x="193.5" y="297.0" font-size="8" text-anchor="middle" fill="#222222">listo</text>
+<line x1="78.0" y1="338.0" x2="309.1" y2="338.0" stroke="#333333" stroke-width="1"/>
+<polygon points="309.1,338.0 300.1,334.0 300.1,342.0" fill="#333333" stroke="#333333" stroke-width="1"/>
+<text x="193.5" y="333.0" font-size="8" text-anchor="middle" fill="#222222">cambiarCanal(canalConsola)</text>
+<line x1="78.0" y1="374.0" x2="309.1" y2="374.0" stroke="#333333" stroke-width="1"/>
+<polygon points="309.1,374.0 300.1,370.0 300.1,378.0" fill="#333333" stroke="#333333" stroke-width="1"/>
+<text x="193.5" y="369.0" font-size="8" text-anchor="middle" fill="#222222">enviar(...) [ahora por consola]</text>
+<rect x="157.7" y="430.0" width="307.6" height="26.0" rx="0" fill="#EAF6EE" stroke="#2A7F62" stroke-width="1"/>
+<text x="311.5" y="447.0" font-size="8" text-anchor="middle" fill="#222222">La abstracción decide el contenido; el canal decide cómo se entrega.</text>
+</svg>
